@@ -1,0 +1,258 @@
+:root{
+  --gray:#212121;
+  --green:#009660;
+  --white:#e9e9e9;
+  --black: #0c0c0c;
+  --lgrey: #929292;
+}
+.green{ color: var(--green); }
+.lgrey{ color: var(--lgrey); }
+.white{ color: var(--white); }
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  color: var(--white);
+}
+html,body{
+  height:100%;
+  width:100%;
+}
+body{
+  background: var(--black);
+}
+/* Header */
+.header{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:20px;
+  position:fixed;
+  width:100%;
+}
+.logo{
+  display:flex;
+  align-items:center;
+  gap:0.5rem;
+}
+.logo img{
+  width:40px;
+  height:40px;
+  border-radius:50%;
+}
+.right-section{
+  display:flex;
+  align-items:center;
+  gap:3rem;
+  margin-right:20px;
+}
+.nav-links{
+  list-style:none;
+  display:flex;
+  gap:20px;
+}
+.nav-links li a{
+  text-decoration:none;
+  font-size:16px;
+  transition:all .4s ease;
+}
+.nav-links li a:hover{
+  color:#775af9;
+}
+.icons{
+  display:flex;
+  align-items:center;
+  gap:20px;
+}
+.profile img{
+  width:40px;
+  height:40px;
+  border-radius:50%;
+}
+.right-section-1{
+  display:none;
+}
+/* Header Responsive */
+@media (max-width:600px){
+.right-section{
+display:none;
+}
+.right-section-1{
+display:flex;
+align-items:center;
+gap:1rem;
+}
+}
+/* Main */
+main{
+padding-top:100px;
+}
+/* Hero Section */
+.section-1{
+padding:0 5vw;
+display:flex;
+align-items:flex-start;
+justify-content:space-between;
+font-family:Arial, Helvetica, sans-serif;
+}
+.section-1 .left{
+width:42%;
+}
+.section-1 .left h1{
+font-size:30px;
+}
+/* Tags */
+.section-1 .left .tags{
+display:flex;
+align-items:center;
+gap:5px;
+flex-wrap:wrap;
+margin:10px 0;
+}
+.section-1 .left .tags h4{
+background:var(--gray);
+padding:10px;
+border-radius:5px;
+font-size:14px;
+}
+.left .price{
+font-size:35px;
+}
+.left .price .lgrey{
+font-size:15px;
+font-weight:500;
+}
+/* Buttons */
+.button{
+display:flex;
+align-items:center;
+gap:10px;
+margin:20px 0;
+}
+.button .btn-primary{
+padding:10px 30px;
+background:var(--green);
+border:none;
+font-size:20px;
+border-radius:5px;
+}
+.button .btn-secondary{
+padding:10px 30px;
+border:none;
+font-size:20px;
+border-radius:5px;
+background:var(--gray);
+}
+/* Right section */
+.section-1 .right{
+width:40%;
+}
+.section-1 .right .right-in{
+width:100%;
+border-radius:5px;
+overflow:hidden;
+}
+.section-1 .right .right-in .image{
+width:100%;
+height:25vw;
+}
+.section-1 .right .right-in .image img{
+width:100%;
+height:100%;
+object-fit:cover;
+}
+.section-1 .right .right-in .image-bottom{
+padding:10px;
+padding-top:20px;
+background:var(--gray);
+display:flex;
+align-items:center;
+justify-content:space-between;
+flex-wrap:wrap;
+gap:8px;
+}
+.right-in .image-bottom h4{
+background:#151515;
+border-radius:5px;
+padding:10px 15px;
+width:45%;
+}
+/* Section 2 */
+.section-2{
+padding:100px 70px;
+display:flex;
+align-items:center;
+justify-content:center;
+flex-direction:column;
+}
+.section-2 h1{
+font-family:Helvetica,sans-serif;
+font-size:150px;
+background-image:url(https://w0.peakpx.com/wallpaper/448/780/HD-wallpaper-flower-splash-paint-orange-design-graffiti-abstract-floral-leaves-bright-flower-colour.jpg);
+background-size:cover;
+background-clip:text;
+position:relative;
+color:transparent;
+}
+.section-2 h1.bloom{
+position:absolute;
+filter:blur(80px);
+}
+.section-2 h3{
+font-size:45px;
+font-family:Helvetica,sans-serif;
+text-transform:capitalize;
+letter-spacing:-1px;
+}
+/* Tablet */
+@media (max-width:900px){
+.section-2 h1{
+font-size:15vw;
+white-space:nowrap;
+}
+.section-2 h3{
+font-size:4vw;
+text-align:center;
+}
+}
+/* Mobile Layout */
+@media (max-width:800px){
+main{
+padding-top:50px;
+}
+.section-1{
+flex-direction:column-reverse;
+padding:15px 4vw;
+margin:0;
+}
+.section-1 .left{
+width:100%;
+}
+.section-1 .left h1{
+font-size:33px;
+}
+.section-1 .right{
+width:100%;
+}
+.section-1 .right .right-in .image{
+height:50vw;
+}
+.right-in .image-bottom h4{
+padding:6px 12px;
+font-size:3vw;
+width:45%;
+}
+}
+/* Small Mobile */
+@media (max-width:600px){
+.section-1 .left h1{
+font-size:5vw;
+}
+.button{
+flex-direction:column;
+align-items:flex-start;
+}
+.section-2{
+padding:80px 20px;
+}
+}
